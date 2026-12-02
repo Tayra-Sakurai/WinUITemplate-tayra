@@ -1,7 +1,7 @@
 # AGENTS.md
 
 ## Project & Layout
-- Stack: C#, .NET 11, Windows App SDK, WinUI 3.
+- Stack: C#, .NET 11, Windows App SDK, WinUI.
 - App project directory: `<path/to/App.csproj>`
 - Localization resources: `<path/to/Strings/en-US/Resources.resw>`, `<path/to/Strings/ja-JP/Resources.resw>`
 - Do not manually edit `bin/`, `obj/`, or compiler-generated XAML/C# files.
